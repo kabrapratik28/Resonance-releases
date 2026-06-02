@@ -1,0 +1,8 @@
+<?xml version="1.0" standalone="yes"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Resonance</title>
+    <link>https://raw.githubusercontent.com/kabrapratik28/Resonance-releases/main/appcast.xml</link>
+    <description>Resonance updates (Sparkle).</description>
+  </channel>
+</rss>
